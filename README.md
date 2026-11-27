@@ -53,9 +53,6 @@ impact, travel tech, and human-centred AI.
 ![Quarto](https://img.shields.io/badge/Quarto-74AADB?style=flat-square&logo=quarto&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
-
-Or a clickable version linking to Google Colab:
-
 ---
 
 ## 🚀 Featured Projects
