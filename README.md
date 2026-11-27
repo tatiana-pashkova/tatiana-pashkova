@@ -1,16 +1,128 @@
-## Hi there 👋
+# Hi, I'm Tatiana!
 
-<!--
-**tatiana-pashkova/tatiana-pashkova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist | Quantitative Researcher | PhD in Linguistics**
 
-Here are some ideas to get you started:
+I am a data scientist with a PhD in Linguistics and a background in quantitative research and statistical
+modelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+After 8 years of analysing language data in academic research, I expanded
+my technical expertise to data science in industry through an intensive
+bootcamp at WBS Coding School.
+
+I am passionate about translating complex and messy data into
+actionable insights and developing data-driven solutions
+that have a positive impact on people and society.
+
+📍 Based in Germany
+
+🌱 Particularly interested in sustainability, social
+impact, travel tech, and human-centred AI.
+
+🌍 A curious traveller, fascinated by cultural diversity and different ways of experiencing the world — a curiosity that once took me around the globe.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Databases
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Data Science & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
+
+- Exploratory data analysis and data visualisation
+- Supervised and unsupervised machine learning
+- Statistical modelling and hypothesis testing
+- A/B testing and experimental design
+- Large language models (LLMs) and RAG
+
+### Deployment Development, and Reporting Tools
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-74AADB?style=flat-square&logo=quarto&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+
+
+Or a clickable version linking to Google Colab:
+
+---
+
+## 🚀 Featured Projects
+
+### 🚲 BikeCast – Forecasting Bike-Sharing Demand
+
+An end-to-end collaborative data science project
+predicting hourly bike-sharing demand in Berlin,
+Cologne, and Dresden based on weather and time.
+
+- Data collection, cleaning, and feature engineering
+- Exploratory data analysis and visualisation
+- Machine learning model development and evaluation
+- Real-time weather forecast integration
+- Interactive web application with a cloud-hosted database
+
+**Tech stack:** Python, Pandas, Scikit-learn, CatBoost,
+Streamlit, MySQL, Railway, OpenWeather API
+
+[View Repository](https://github.com/leylabk/BikeCast---Streamlit-app) |
+[Explore Live App](https://bikecast-app.streamlit.app/)
+
+### 🛴 Automated Data Pipeline for Urban Mobility
+
+A cloud-based data pipeline integrating weather
+forecasts and flight arrival data to support
+data-driven e-scooter operations.
+
+**Tech stack:** Python, REST APIs, MySQL,
+Google Cloud Run Functions, Google Cloud Scheduler
+
+[View Repository](https://github.com/tatiana-pashkova/weather-flights-etl-pipeline)
+
+### 🇪🇺 Horizon Europe Funding Analysis
+
+An SQL-based analysis exploring research and
+innovation funding within the Horizon Europe
+programme.
+
+**Tech stack:** SQL, MySQL, Quarto
+
+[View Repository](https://osf.io/mqdpv/overview)
+
+---
+
+## 🎓 Education & Research Background
+
+- **Data Science Bootcamp** — WBS Coding School, 2026
+- **PhD in Linguistics** — RPTU
+  Kaiserslautern-Landau, 2024 (summa cum laude)
+- **MA in Applied Linguistics** — University of Bonn, 2018
+
+My academic background includes:
+
+- Quantitative research and statistical modelling
+- Analysis of complex linguistic datasets
+- 8 peer-reviewed publications
+- Presentations at 12 international conferences
+- International and interdisciplinary collaboration
+- Research project coordination and mentoring
+
+---
+
+## 🤝 Let's Connect!
+
+I am interested in opportunities where data science,
+research, and technology can contribute to meaningful
+real-world solutions.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tatiana-pashkova/)
