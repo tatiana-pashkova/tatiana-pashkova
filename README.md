@@ -75,6 +75,22 @@ Streamlit, MySQL, Railway, OpenWeather API
 [View Repository](https://github.com/leylabk/BikeCast---Streamlit-app) |
 [Explore Live App](https://bikecast-app.streamlit.app/)
 
+### 📈 A/B Testing – Optimizing Website Conversion 
+
+A collaborative data science project evaluating the causal impact of four call-to-action (CTA) button designs on customer engagement, using simulated experimental data from an e-commerce case study.
+
+- Randomized experimentation with a 2 × 2 factorial design
+- A priori power analysis to determine the sample size
+- Funnel analysis between Stages 1 & 2 involving 100,000+ website visits
+- Chi-square test and pairwise comparisons with Bonferroni correction
+- Evidence-based business recommendations to improve customer engagement and avoid unnecessary implementation costs
+
+**Key finding:** Two variants with white button designs significantly outperformed two red variants. However, no statistically significant difference was found between the best-performing white designs, motivating recommendations for further experimentation.
+
+**Tech stack:** Python, Pandas, SciPy, Statsmodels, Regex, Jupyter Notebook
+
+[View Repository](https://github.com/tatiana-pashkova/power_analysis_ab_test)
+
 ### 🛴 Automated Data Pipeline for Urban Mobility
 
 A cloud-based data pipeline integrating weather
