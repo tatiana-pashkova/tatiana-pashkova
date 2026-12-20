@@ -88,7 +88,7 @@ Developed a Retrieval-Augmented Generation (RAG) chatbot that answers questions 
 
 **Tech stack:** Python, LlamaIndex, Hugging Face, Sentence Transformers, Groq API, Gradio, Railway
 
-[📂 GitHub Repository](https://github.com/Om4143/harry-potter-rag-chatbot)
+[View Repository](https://github.com/Om4143/harry-potter-rag-chatbot)
 
 *Collaborative project completed as part of the Data Science programme at WBS Coding School.*
 
