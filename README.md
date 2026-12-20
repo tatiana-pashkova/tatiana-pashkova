@@ -75,6 +75,23 @@ Streamlit, MySQL, Railway, OpenWeather API
 [View Repository](https://github.com/leylabk/BikeCast---Streamlit-app) |
 [Explore Live App](https://bikecast-app.streamlit.app/)
 
+### ⚡ RAG Chatbot | Conversational AI & Semantic Search
+
+Developed a Retrieval-Augmented Generation (RAG) chatbot that answers questions based on a 78,000-word literary corpus (*Harry Potter and the Philosopher's Stone*).
+
+- Built an end-to-end RAG pipeline covering text preprocessing, chunking, embeddings, vector indexing, semantic retrieval, and LLM-based answer generation.
+- Integrated conversational memory and context-grounded generation into an interactive Gradio web application.
+- Systematically evaluated 8 chatbot configurations and improved response quality.
+- Identified limitations of similarity-based retrieval for aggregation and exhaustive information retrieval, highlighting the advantages of combining RAG with structured databases and SQL queries.
+
+**Business applications:** Intelligent document search, internal knowledge assistants, automated customer support, and conversational information retrieval.
+
+**Tech stack:** Python, LlamaIndex, Hugging Face, Sentence Transformers, Groq API, Gradio, Railway
+
+[📂 GitHub Repository](https://github.com/Om4143/harry-potter-rag-chatbot)
+
+*Collaborative project completed as part of the Data Science programme at WBS Coding School.*
+
 ### 📈 A/B Testing – Optimizing Website Conversion 
 
 A collaborative data science project evaluating the causal impact of four call-to-action (CTA) button designs on customer engagement, using simulated experimental data from an e-commerce case study.
