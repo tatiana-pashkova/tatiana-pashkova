@@ -69,11 +69,12 @@ Cologne, and Dresden based on weather and time.
 - Real-time weather forecast integration
 - Interactive web application with a cloud-hosted database
 
-**Tech stack:** Python, Pandas, Scikit-learn, CatBoost,
+**Tech stack:** Tableau, Python, Pandas, Scikit-learn, CatBoost,
 Streamlit, MySQL, Railway, OpenWeather API
 
 [View Repository](https://github.com/leylabk/BikeCast---Streamlit-app) |
 [Explore Live App](https://bikecast-app.streamlit.app/)
+[View Tableau dashboard](https://public.tableau.com/views/BikeCastInteractiveDashboardonBike-SharingDemand/BikeCastDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### ⚡ RAG Chatbot | Conversational AI & Semantic Search
 
